@@ -1,0 +1,57 @@
+# Daily GitHub Telemetry & Field Notebook SVG Sync
+# Runs `npm run build` (generate + verify) and commits only when assets change.
+
+name: Update Profile Assets
+
+on:
+  schedule:
+    # Daily at 00:30 UTC
+    - cron: "30 0 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "config/**"
+      - "scripts/**"
+      - "package.json"
+      - ".github/workflows/update-profile.yml"
+
+concurrency:
+  group: update-profile-assets
+  cancel-in-progress: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Generate and verify profile SVGs
+        run: npm run build
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+          STRICT_LIVE: "true"
+
+      - name: Commit and push updated assets
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/ data/telemetry-cache.json
+          if git diff --cached --quiet; then
+            echo "No SVG changes detected."
+          else
+            git commit -m "chore(assets): refresh field notebook telemetry [skip ci]"
+            git push
+          fi

@@ -1,238 +1,106 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,50:764ba2,100:f093fb&height=280&section=header&text=TREE_HEY&fontSize=90&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=🎓%20Nanjing%20University%20|%20Intelligent%20Software%20Engineering&descAlignY=55&descSize=20&descColor=ffffff" />
-</div>
-
-<!-- Animated Social Links -->
-<div align="center">
-  <a href="https://github.com/treehey">
-    <img src="https://img.shields.io/badge/GitHub-treehey-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=treehey&style=for-the-badge&color=blueviolet&label=PROFILE+VIEWS" />
-  <img src="https://img.shields.io/github/followers/treehey?style=for-the-badge&logo=github&color=764ba2" />
-</div>
-
-<br />
-
-<!-- Animated Typing -->
-<div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=4000&pause=1000&color=667EEA&center=true&vCenter=true&multiline=true&repeat=false&width=800&height=100&lines=%E2%9C%A8+Welcome+to+my+Digital+Universe+%E2%9C%A8;Where+Code+Meets+Intelligence" alt="Typing SVG" />
-  </a>
-</div>
-
-<br />
-
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=500&color=764BA2&center=true&vCenter=true&width=700&lines=console.log(%22Hello%2C+World!+I'm+Tree_Hey%22);print(%22Student+%40+Nanjing+University%22);echo+%22Exploring+Intelligent+Software+Engineering%22;%2F%2F+Turning+Coffee+into+Code+%E2%98%95" alt="Code Typing" />
-</div>
-
-<br />
-
-<!-- Animated Gradient Line -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" />
-
-<br />
-
-<!-- Snake Animation - 贪吃蛇动画 -->
-<div align="center">
-  <h3>🐍 Watch the Snake Eat My Contributions!</h3>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/treehey/treehey/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/treehey/treehey/output/github-snake.svg" />
-    <img alt="Snake animation" src="https://raw.githubusercontent.com/treehey/treehey/output/github-snake-dark.svg" />
-  </picture>
-</div>
-
-<br />
-
-<!-- About Me Section with Glowing Border -->
-<div align="center">
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<h3 align="center">
-  <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30" />
-  <samp> About Me </samp>
-</h3>
-
-```yaml
-name: Tree_Hey
-location: Nanjing, China 🇨🇳
-education:
-  university: Nanjing University (NJU)
-  major: Intelligent Software Engineering
-  focus: AI & Software Development
-
-current_status:
-  - 🔭 Working on: Personal Projects
-  - 🌱 Learning: C#, Python, AI/ML
-  - 💡 Interests: Code, AI, Innovation
-  - ⚡ Fun fact: I debug with coffee ☕
-
-philosophy: "Code is poetry written in logic"
-```
-
-</td>
-<td width="50%" valign="top">
-
-<h3 align="center">
-  <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30" />
-  <samp> GitHub Analytics </samp>
-</h3>
-
-<br />
-
-<div align="center">
-  <!-- GitHub 官方徽章 - 永远不会挂 -->
-  <img src="https://img.shields.io/github/stars/treehey?style=for-the-badge&logo=github&label=Total%20Stars&color=667eea" />
-  <img src="https://img.shields.io/github/commit-activity/m/treehey/treehey?style=for-the-badge&logo=github&label=Commits&color=764ba2" />
-  <img src="https://img.shields.io/github/last-commit/treehey/treehey?style=for-the-badge&logo=github&label=Last%20Commit&color=f093fb" />
-</div>
-
-<br />
-
-<div align="center">
-  <img src="https://img.shields.io/badge/Python-🐍%20Main%20Language-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/C%23-💻%20Learning-239120?style=for-the-badge&logo=csharp&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML%2FCSS-🎨%20Frontend-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-</div>
-
-</td>
-</tr>
-</table>
-</div>
-
-<br />
-
-<!-- Animated Gradient Line -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" />
-
-<br />
-
-<!-- Tech Stack with Animation -->
-<h2 align="center">
-  <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="25" />
-  <samp> Tech Stack & Arsenal </samp>
-</h2>
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=python,cs,cpp,java,html,css,js,ts" />
-  <br />
-  <img src="https://skillicons.dev/icons?i=dotnet,pytorch,tensorflow,git,github,vscode,visualstudio,idea" />
-  <br />
-  <img src="https://skillicons.dev/icons?i=linux,docker,mysql,mongodb,azure,aws,figma,md" />
-</div>
-
-<br />
-
-<!-- Animated Gradient Line -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" />
-
-<br />
-
-<!-- Animated Progress Bars -->
-<h3 align="center">📊 Skill Proficiency</h3>
-<div align="center">
-
-```text
-Python          ████████████████████░░░░░   80%
-C#              ██████████████░░░░░░░░░░░   56%
-HTML/CSS        ████████████████████░░░░░   80%
-Git & GitHub    ██████████████████░░░░░░░   72%
-AI/ML           ██████████████░░░░░░░░░░░   56%
-```
-
-</div>
-
-<br />
-
-<!-- GitHub Streak Stats -->
-<h2 align="center">
-  <img src="https://media.giphy.com/media/W5eoZHPpUx9sapR0eu/giphy.gif" width="30" />
-  <samp> Contribution Stats </samp>
-</h2>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats-eight.vercel.app?user=treehey&theme=tokyonight&hide_border=true&background=1a1b27" alt="GitHub Streak" />
-</div>
-
-<br />
-
-<!-- Activity Graph -->
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=treehey&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=38bdae&area=true&area_color=70a5fd&hide_border=true" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=treehey&bg_color=ffffff&color=667eea&line=764ba2&point=f093fb&area=true&area_color=667eea&hide_border=true" />
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=treehey&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=38bdae&area=true&area_color=70a5fd&hide_border=true" alt="Activity Graph" />
-  </picture>
-</div>
-
-<br />
-
-<!-- Animated Gradient Line -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" />
-
-<br />
-
-<!-- Trophy Section with Glow -->
-<h2 align="center">
-  <img src="https://media.giphy.com/media/3oriO04qxVReM5rJEA/giphy.gif" width="30" />
-  <samp> Trophy Cabinet </samp>
-</h2>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-trophy.vercel.app/?username=treehey&theme=algolia&no-frame=true&no-bg=true&margin-w=10&margin-h=10&column=7" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-trophy.vercel.app/?username=treehey&theme=flat&no-frame=true&margin-w=10&margin-h=10&column=7" />
-    <img src="https://github-profile-trophy.vercel.app/?username=treehey&theme=algolia&no-frame=true&no-bg=true&margin-w=10&margin-h=10&column=7" alt="Trophy" />
-  </picture>
-</div>
-
-<br />
-
-<!-- Quote Section -->
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
-    <source media="(prefers-color-scheme: light)" srcset="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=default" />
-    <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Quote" />
-  </picture>
-</div>
-
-<br />
-
-<!-- Animated Gradient Line -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" />
-
-<br />
-
-<!-- Footer with Social Links -->
-<div align="center">
-  <h3>
-    <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="30" />
-    <samp> Let's Connect! </samp>
-  </h3>
-  
-  <a href="https://github.com/treehey">
-    <img src="https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github" />
-  </a>
-</div>
-
-<br />
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,50:764ba2,100:f093fb&height=120&section=footer&text=Thanks%20for%20visiting!%20⭐&fontSize=24&fontColor=ffffff&animation=twinkling&fontAlignY=70" />
-</div>
-
-<!-- Hidden Easter Egg -->
 <!--
-  ╔══════════════════════════════════════════════════════════════╗
-  ║                                                              ║
-  ║   🎉 You found the secret! You're a true code explorer! 🎉   ║
-  ║                                                              ║
-  ║         "The best code is the code you never write"          ║
-  ║                       - Tree_Hey                             ║
-  ║                                                              ║
-  ╚══════════════════════════════════════════════════════════════╝
+  TREE_HEY // FIELD NOTEBOOK — VOL. 04
+  Editorial warm-paper GitHub profile, auto-synced daily via GitHub Actions.
+-->
+
+<div align="center">
+  <a href="https://treehey.github.io/" target="_blank" rel="noreferrer">
+    <img src="./assets/hero.svg" width="100%" alt="TREE_HEY — Field Notebook" />
+  </a>
+</div>
+
+<p align="center">
+  <a href="https://treehey.github.io/"><strong>Portfolio</strong> · treehey.github.io ↗</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="mailto:123kevinlio@gmail.com"><strong>Email</strong> · 123kevinlio@gmail.com</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://www.instagram.com/tree_hey/"><strong>Instagram</strong> · @tree_hey ↗</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://github.com/treehey?tab=repositories"><strong>Archive</strong> · All Repos ↗</a>
+</p>
+
+<br />
+
+<!-- 01 / SELECTED WORKS -->
+<div align="center">
+  <img src="./assets/sec-works.svg" width="100%" alt="01 / Selected Works" />
+</div>
+
+<div align="center">
+  <a href="https://github.com/treehey/SlothSpace"><img src="./assets/work-01-slothspace.svg" width="49%" alt="SlothSpace" /></a>
+  <a href="https://github.com/treehey/NJU-Login-Pro"><img src="./assets/work-02-nju-login-pro.svg" width="49%" alt="NJU Login Pro" /></a>
+  <br />
+  <a href="https://njumatch.com"><img src="./assets/work-03-nju-match.svg" width="49%" alt="NJU Match" /></a>
+  <a href="https://github.com/treehey/slothtrip"><img src="./assets/work-04-slothtrip.svg" width="49%" alt="SlothTrip" /></a>
+  <br />
+  <a href="https://studiofimel.com/"><img src="./assets/work-05-fimel.svg" width="49%" alt="Fimel Studio" /></a>
+  <a href="https://github.com/FimelStudio/bingo-but-dont-do-it"><img src="./assets/work-06-bingo-dont.svg" width="49%" alt="Bingo But Don't Do It" /></a>
+</div>
+
+<br />
+
+<!-- 02 / FIELD TELEMETRY -->
+<div align="center">
+  <img src="./assets/sec-telemetry.svg" width="100%" alt="02 / Field Telemetry" />
+</div>
+
+<div align="center">
+  <img src="./assets/telemetry.svg" width="100%" alt="GitHub Field Telemetry — Auto-synced daily" />
+</div>
+
+<br />
+
+<!-- 03 / CONTRIBUTION TRACE -->
+<div align="center">
+  <img src="./assets/sec-trace.svg" width="100%" alt="03 / Contribution Trace" />
+</div>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/treehey/treehey/output/github-snake.svg" width="100%" alt="Vermilion trace across mossy contributions" />
+  <br />
+  <sub><em>A vermilion trace wandering quietly across mossy commits · refreshed every 12 hours</em></sub>
+</div>
+
+<br />
+
+<!-- 04 / FIELD NOTES (Easter Egg Foldout) -->
+<details>
+<summary><strong><code>04 / FIELD NOTES</code></strong> &nbsp;·&nbsp; Loose pages tucked inside the notebook <em>(click to unfold)</em></summary>
+
+<br />
+
+> *"I care less about flashy demos, and more about shipping ideas into usable, running software — with small details tucked away for those who look closely."*
+
+- **Craft Log**: Started learning how systems behave through **Minecraft datapacks & voxel logic**, moved on to treating the browser as an interactive sketchbook, and now focus on **real-world campus & local-first products** (`NJU Match`, `NJU Login Pro`, `SlothSpace`, `SlothTrip`) alongside **AI agents and quiet developer tools**.
+- **Sloth Mode**: Slow enough to see the real structure of a problem; deliberate and restrained when shipping the solution.
+- **Off-Screen**: Occasionally behind a viewfinder chasing street light and geometry, looping J-pop, and still experimenting with unusual mechanics inside voxel worlds.
+- **A Quiet Note**: Since you opened this foldout — view the **Raw** source of this README and scroll to the very bottom for an unprinted ex libris stamp.
+
+</details>
+
+<br />
+
+<!-- COLOPHON FOOTER -->
+<div align="center">
+  <a href="https://treehey.github.io/" target="_blank" rel="noreferrer">
+    <img src="./assets/footer.svg" width="100%" alt="TREE_HEY Colophon" />
+  </a>
+</div>
+
+<!--
+  ╔════════════════════════════════════════════════════════════════════╗
+  ║  EX LIBRIS · TREE_HEY // FIELD NOTEBOOK VOL. 04                    ║
+  ╟────────────────────────────────────────────────────────────────────╢
+  ║                                                                    ║
+  ║              .---.         "Sloth pace, sharp craft."              ║
+  ║            .'  _  '.                                               ║
+  ║           /  (o o)  \      You actually opened the raw source.     ║
+  ║          |    \_/    |     Most people scroll past;                ║
+  ║        ======================  a few look behind the paper.        ║
+  ║           \  /   \  /                                              ║
+  ║            `       `       Keep building useful things with        ║
+  ║                            a little quiet personality inside.      ║
+  ║                                                                    ║
+  ║                                             — Tree_Hey [SLOTH]     ║
+  ╚════════════════════════════════════════════════════════════════════╝
 -->

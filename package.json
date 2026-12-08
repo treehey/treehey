@@ -1,0 +1,18 @@
+{
+  "name": "treehey-profile",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Field Notebook GitHub profile generator and automated SVG telemetry for @treehey.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "generate": "node scripts/generate-assets.mjs",
+    "generate:offline": "node scripts/generate-assets.mjs --offline",
+    "verify": "node scripts/verify-assets.mjs",
+    "build": "npm run generate && npm run verify"
+  },
+  "author": "Tree_Hey <123kevinlio@gmail.com>",
+  "license": "MIT"
+}

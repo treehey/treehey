@@ -1,0 +1,166 @@
+/**
+ * Single source of truth for @treehey's GitHub Field Notebook profile.
+ * Edit copy, featured works, or palette here, then run `npm run build`.
+ */
+
+export const PROFILE = {
+  username: process.env.GITHUB_USERNAME || 'treehey',
+  displayName: 'TREE_HEY',
+  edition: 'FIELD NOTEBOOK  ·  VOL. 04',
+  archiveTag: 'TREE_HEY // ARCHIVE',
+  statusLabel: 'SLOTH MODE · BUILDING',
+  eyebrow: 'DIGITAL CRAFTSMAN  ·  SOFTWARE ENGINEERING',
+  mottoPrefix: 'Sloth pace, ',
+  mottoAccent: 'sharp craft.',
+  headline: 'Shipping real software people actually use — beyond throwaway demos.',
+  subheadline: 'Local-first instruments, campus tools, voxel worlds & quiet web experiments.',
+  pillars: [
+    { num: '01', label: 'LOCAL-FIRST' },
+    { num: '02', label: 'FULL-STACK' },
+    { num: '03', label: 'AI & AGENTS' },
+    { num: '04', label: 'VOXEL / LENS' },
+  ],
+  specimen: {
+    tag: 'SPECIMEN 01',
+    meta: 'ISO 200 · 35MM',
+    caption: 'fig. 01 — slow by nature, deliberate by craft',
+  },
+  stamp: {
+    top: 'SLOTH',
+    bottom: 'VOL. 04',
+  },
+  indexLine: 'INDEX — 01 WORKS  ·  02 TELEMETRY  ·  03 TRACE  ·  04 FIELD NOTES',
+  portfolioLabel: 'TREEHEY.GITHUB.IO',
+  colophonQuote: '"Useful things, with a bit of personality."',
+  colophonHint: 'CHECK RAW FOR A NOTE',
+};
+
+export const PALETTE = {
+  bg: '#FAF8F5',
+  bgSubtle: '#F2EEE5',
+  bandBg: '#F4F0E7',
+  border: '#DED8CC',
+  borderStrong: '#CBC3B4',
+  hairline: '#E6E0D4',
+  dot: '#C8C0B1',
+  ink: '#161614',
+  inkSecondary: '#54524B',
+  inkMuted: '#858176',
+  accent: '#D94A26',       // Vermilion stamp accent
+  moss: '#59633A',         // Moss green
+  mossMid: '#889962',
+  sky: '#5D808E',          // Faded sky
+  ochre: '#B87D32',        // Warm ochre
+  slate: '#747169',
+  plum: '#75628A',
+  slothBgCircle: '#EFECE3',
+};
+
+export const SECTIONS = [
+  {
+    file: 'sec-works.svg',
+    num: '01',
+    title: 'SELECTED WORKS',
+    note: 'From ideas to running software',
+  },
+  {
+    file: 'sec-telemetry.svg',
+    num: '02',
+    title: 'FIELD TELEMETRY',
+    note: 'Live GitHub log · synced daily',
+  },
+  {
+    file: 'sec-trace.svg',
+    num: '03',
+    title: 'CONTRIBUTION TRACE',
+    note: 'Vermilion path across mossy commits',
+  },
+];
+
+export const WORKS = [
+  {
+    id: '01',
+    slug: 'slothspace',
+    repo: 'SlothSpace',
+    category: 'LOCAL-FIRST INSTRUMENT',
+    title: 'SlothSpace',
+    subtitle: 'Disk Visualizer',
+    desc1: 'See where your Windows storage went and reclaim it safely.',
+    desc2: 'Local-first, zero-telemetry treemap instrument built for clarity.',
+    stack: 'Tauri 2  ·  Rust  ·  React  ·  Treemap',
+    lang: 'Rust',
+    accentKey: 'moss',
+    fallbackBadge: 'PREVIEW',
+  },
+  {
+    id: '02',
+    slug: 'nju-login-pro',
+    repo: 'NJU-Login-Pro',
+    category: 'BROWSER EXTENSION',
+    title: 'NJU Login Pro',
+    subtitle: 'Auth & Course Radar',
+    desc1: 'Auto-login, local CNN/OCR captcha & slider solver for portals.',
+    desc2: 'Real-time course seat monitor — all data stays on device.',
+    stack: 'Manifest V3  ·  JavaScript  ·  Local OCR',
+    lang: 'JavaScript',
+    accentKey: 'sky',
+    fallbackBadge: 'EDGE STORE',
+  },
+  {
+    id: '03',
+    slug: 'nju-match',
+    repo: null,
+    category: 'CAMPUS PRODUCT',
+    title: 'NJU Match',
+    subtitle: 'Matching Platform',
+    desc1: 'A campus relationship & matching product built for real users.',
+    desc2: 'Designed, shipped, and iterated around authentic encounters.',
+    stack: 'React  ·  Express  ·  PostgreSQL',
+    lang: 'Full-Stack',
+    accentKey: 'accent',
+    fallbackBadge: '3K+ USERS',
+  },
+  {
+    id: '04',
+    slug: 'slothtrip',
+    repo: 'slothtrip',
+    category: 'STRUCTURED STUDIO',
+    title: 'SlothTrip',
+    subtitle: 'Trip Studio',
+    desc1: 'A calm, map-first trip planning studio powered by TripSpec.',
+    desc2: 'Focused on strict validation and lossless local portability.',
+    stack: 'TypeScript  ·  TripSpec 1.1  ·  Local-First',
+    lang: 'TypeScript',
+    accentKey: 'ochre',
+    fallbackBadge: 'IN PROGRESS',
+  },
+  {
+    id: '05',
+    slug: 'fimel',
+    repo: null,
+    category: 'VOXEL & CREATIVE WEB',
+    title: 'Fimel',
+    subtitle: 'Creative Collective',
+    desc1: 'Core member crafting custom maps, datapacks & game systems.',
+    desc2: 'Extended to the web with React Three Fiber and GSAP motion.',
+    stack: 'Minecraft  ·  React Three Fiber  ·  GSAP',
+    lang: 'Creative Web',
+    accentKey: 'moss',
+    fallbackBadge: 'STUDIO',
+  },
+  {
+    id: '06',
+    slug: 'bingo-dont',
+    repo: null,
+    externalRepo: 'FimelStudio/bingo-but-dont-do-it',
+    category: 'FABRIC MOD',
+    title: "Bingo But Don't Do It",
+    subtitle: 'Survival Mod',
+    desc1: 'Multiplayer reverse-Bingo survival driven by voice mind games.',
+    desc2: 'Integrates Simple Voice Chat with offline Vosk recognition.',
+    stack: 'Kotlin  ·  Fabric  ·  Vosk Voice',
+    lang: 'Kotlin',
+    accentKey: 'plum',
+    fallbackBadge: 'OPEN SOURCE',
+  },
+];

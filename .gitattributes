@@ -1,0 +1,7 @@
+# Enforce LF line endings across Windows/Linux to prevent noisy SVG diffs in CI
+* text=auto eol=lf
+*.svg text eol=lf
+*.mjs text eol=lf
+*.yml text eol=lf
+*.md text eol=lf
+*.json text eol=lf

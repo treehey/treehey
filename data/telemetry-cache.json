@@ -1,0 +1,151 @@
+{
+  "syncedDate": "2026.12.08",
+  "publicRepos": 7,
+  "followers": 14,
+  "totalStars": 38,
+  "yearContributions": 402,
+  "activeDays": 63,
+  "latestRepoName": "SlothSpace",
+  "languages": [
+    {
+      "name": "Rust",
+      "bytes": 2038616,
+      "pct": 33.4
+    },
+    {
+      "name": "TypeScript",
+      "bytes": 1602295,
+      "pct": 26.2
+    },
+    {
+      "name": "JavaScript",
+      "bytes": 1244086,
+      "pct": 20.4
+    },
+    {
+      "name": "HTML / CSS",
+      "bytes": 995401,
+      "pct": 16.3
+    },
+    {
+      "name": "Python",
+      "bytes": 195301,
+      "pct": 3.2
+    }
+  ],
+  "repoStars": {
+    "SlothSpace": 0,
+    "NJU-Login-Pro": 32,
+    "slothtrip": 0,
+    "computer-organization-review": 4,
+    "Enzyme": 1,
+    "treehey": 1
+  },
+  "externalStars": {},
+  "weeklySeries": [
+    {
+      "start": "2026-06-10",
+      "value": 0
+    },
+    {
+      "start": "2026-06-17",
+      "value": 2
+    },
+    {
+      "start": "2026-06-24",
+      "value": 1
+    },
+    {
+      "start": "2026-07-01",
+      "value": 3
+    },
+    {
+      "start": "2026-07-08",
+      "value": 5
+    },
+    {
+      "start": "2026-07-15",
+      "value": 4
+    },
+    {
+      "start": "2026-07-22",
+      "value": 11
+    },
+    {
+      "start": "2026-07-29",
+      "value": 2
+    },
+    {
+      "start": "2026-08-05",
+      "value": 0
+    },
+    {
+      "start": "2026-08-12",
+      "value": 0
+    },
+    {
+      "start": "2026-08-19",
+      "value": 0
+    },
+    {
+      "start": "2026-08-26",
+      "value": 27
+    },
+    {
+      "start": "2026-09-02",
+      "value": 5
+    },
+    {
+      "start": "2026-09-09",
+      "value": 15
+    },
+    {
+      "start": "2026-09-16",
+      "value": 1
+    },
+    {
+      "start": "2026-09-23",
+      "value": 0
+    },
+    {
+      "start": "2026-09-30",
+      "value": 0
+    },
+    {
+      "start": "2026-10-07",
+      "value": 0
+    },
+    {
+      "start": "2026-10-14",
+      "value": 0
+    },
+    {
+      "start": "2026-10-21",
+      "value": 0
+    },
+    {
+      "start": "2026-10-28",
+      "value": 2
+    },
+    {
+      "start": "2026-11-04",
+      "value": 1
+    },
+    {
+      "start": "2026-11-11",
+      "value": 0
+    },
+    {
+      "start": "2026-11-18",
+      "value": 0
+    },
+    {
+      "start": "2026-11-25",
+      "value": 2
+    },
+    {
+      "start": "2026-12-02",
+      "value": 0
+    }
+  ]
+}

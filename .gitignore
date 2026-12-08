@@ -1,0 +1,13 @@
+# Dependencies & runtime artifacts
+node_modules/
+*.log
+
+# OS & editor clutter
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local scratch & preview exports
+.preview/
+*.tmp

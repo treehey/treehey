@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="218" viewBox="0 0 880 218" role="img" aria-label="GitHub Field Telemetry">
+  <rect x="0.5" y="0.5" width="879" height="217" rx="6" fill="#FAF8F5" stroke="#DED8CC" />
+  <rect x="1" y="1" width="878" height="31" rx="5" fill="#F2EEE5" opacity="0.7" />
+
+  <line x1="1" y1="32" x2="879" y2="32" stroke="#E6E0D4" stroke-width="1" />
+  <line x1="248" y1="32" x2="248" y2="217" stroke="#E6E0D4" stroke-width="1" />
+  <line x1="592" y1="32" x2="592" y2="217" stroke="#E6E0D4" stroke-width="1" />
+
+  <text x="24" y="20.5" font-family="'SF Mono', 'JetBrains Mono', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="1.6" fill="#858176">OBSERVATION LOG  ·  LIVE GITHUB TELEMETRY</text>
+  <text x="856" y="20.5" text-anchor="end" font-family="'SF Mono', 'JetBrains Mono', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="1.2" fill="#858176">SYNCED 2026.12.08 UTC</text>
+
+  <!-- Left column: summary counters -->
+  <text x="26" y="57" font-family="'SF Mono', 'JetBrains Mono', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="1.4" fill="#858176">CONTRIBUTIONS · 12M</text>
+  <text x="26" y="114" font-family="Georgia, 'Times New Roman', serif" font-size="52" font-weight="700" fill="#161614">402</text>
+  <text x="150" y="112" font-family="'SF Mono', 'JetBrains Mono', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="10" fill="#D94A26">↗ ACTIVE</text>
+
+  <line x1="26" y1="136" x2="222" y2="136" stroke="#E6E0D4" stroke-width="1" stroke-dasharray="2 3" />
+
+  <text x="26" y="158" font-family="'SF Mono', 'JetBrains Mono', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="9" letter-spacing="1" fill="#858176">STARS</text>
+  <text x="26" y="185" font-family="'Helvetica Neue', 'SF Pro Display', 'Segoe UI', Arial, sans-serif" font-size="22" font-weight="700" fill="#161614">38</text>
+
+  <text x="104" y="158" font-family="'SF Mono', 'JetBrains Mono', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="9" letter-spacing="1" fill="#858176">REPOS</text>
+  <text x="104" y="185" font-family="'Helvetica Neue', 'SF Pro Display', 'Segoe UI', Arial, sans-serif" font-size="22" font-weight="700" fill="#161614">7</text>
+
+  <text x="172" y="158" font-family="'SF Mono', 'JetBrains Mono', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="9" letter-spacing="1" fill="#858176">DAYS</text>
+  <text x="172" y="185" font-family="'Helvetica Neue', 'SF Pro Display', 'Segoe UI', Arial, sans-serif" font-size="22" font-weight="700" fill="#59633A">63</text>
+
+  <!-- Middle column: 26-week cadence bars -->
+  <text x="272" y="57" font-family="'SF Mono', 'JetBrains Mono', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="1.4" fill="#858176">CADENCE  ·  LAST 26 WEEKS</text>
+  <text x="568" y="57" text-anchor="end" font-family="'SF Mono', 'JetBrains Mono', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="9.5" fill="#54524B">LATEST: <tspan fill="#D94A26">SlothSpace</tspan></text>
+
+  <line x1="272" y1="92" x2="568" y2="92" stroke="#E6E0D4" stroke-width="0.8" stroke-dasharray="2 4" />
+  <line x1="272" y1="129" x2="568" y2="129" stroke="#E6E0D4" stroke-width="0.8" stroke-dasharray="2 4" />
+  <line x1="272" y1="166.5" x2="568" y2="166.5" stroke="#DED8CC" stroke-width="1" />
+
+  <g>
+    <rect x="272.0" y="162.0" width="7.4" height="4" rx="1.5" fill="#E6E0D4" opacity="0.92"><animate attributeName="height" from="2" to="4" dur="0.55s" begin="0.05s" fill="freeze" /><animate attributeName="y" from="164" to="162.0" dur="0.55s" begin="0.05s" fill="freeze" /></rect>
+    <rect x="283.4" y="158.0" width="7.4" height="8" rx="1.5" fill="#889962" opacity="0.92"><animate attributeName="height" from="2" to="8" dur="0.55s" begin="0.08s" fill="freeze" /><animate attributeName="y" from="164" to="158.0" dur="0.55s" begin="0.08s" fill="freeze" /></rect>
+    <rect x="294.8" y="158.0" width="7.4" height="8" rx="1.5" fill="#889962" opacity="0.92"><animate attributeName="height" from="2" to="8" dur="0.55s" begin="0.10s" fill="freeze" /><animate attributeName="y" from="164" to="158.0" dur="0.55s" begin="0.10s" fill="freeze" /></rect>
+    <rect x="306.2" y="158.0" width="7.4" height="8" rx="1.5" fill="#889962" opacity="0.92"><animate attributeName="height" from="2" to="8" dur="0.55s" begin="0.13s" fill="freeze" /><animate attributeName="y" from="164" to="158.0" dur="0.55s" begin="0.13s" fill="freeze" /></rect>
+    <rect x="317.6" y="152.0" width="7.4" height="14" rx="1.5" fill="#889962" opacity="0.92"><animate attributeName="height" from="2" to="14" dur="0.55s" begin="0.15s" fill="freeze" /><animate attributeName="y" from="164" to="152.0" dur="0.55s" begin="0.15s" fill="freeze" /></rect>
+    <rect x="329.0" y="155.0" width="7.4" height="11" rx="1.5" fill="#889962" opacity="0.92"><animate attributeName="height" from="2" to="11" dur="0.55s" begin="0.17s" fill="freeze" /><animate attributeName="y" from="164" to="155.0" dur="0.55s" begin="0.17s" fill="freeze" /></rect>
+    <rect x="340.4" y="136.0" width="7.4" height="30" rx="1.5" fill="#889962" opacity="0.92"><animate attributeName="height" from="2" to="30" dur="0.55s" begin="0.20s" fill="freeze" /><animate attributeName="y" from="164" to="136.0" dur="0.55s" begin="0.20s" fill="freeze" /></rect>
+    <rect x="351.8" y="158.0" width="7.4" height="8" rx="1.5" fill="#889962" opacity="0.92"><animate attributeName="height" from="2" to="8" dur="0.55s" begin="0.23s" fill="freeze" /><animate attributeName="y" from="164" to="158.0" dur="0.55s" begin="0.23s" fill="freeze" /></rect>
+    <rect x="363.2" y="162.0" width="7.4" height="4" rx="1.5" fill="#E6E0D4" opacity="0.92"><animate attributeName="height" from="2" to="4" dur="0.55s" begin="0.25s" fill="freeze" /><animate attributeName="y" from="164" to="162.0" dur="0.55s" begin="0.25s" fill="freeze" /></rect>
+    <rect x="374.6" y="162.0" width="7.4" height="4" rx="1.5" fill="#E6E0D4" opacity="0.92"><animate attributeName="height" from="2" to="4" dur="0.55s" begin="0.28s" fill="freeze" /><animate attributeName="y" from="164" to="162.0" dur="0.55s" begin="0.28s" fill="freeze" /></rect>
+    <rect x="386.0" y="162.0" width="7.4" height="4" rx="1.5" fill="#E6E0D4" opacity="0.92"><animate attributeName="height" from="2" to="4" dur="0.55s" begin="0.30s" fill="freeze" /><animate attributeName="y" from="164" to="162.0" dur="0.55s" begin="0.30s" fill="freeze" /></rect>
+    <rect x="397.4" y="92.0" width="7.4" height="74" rx="1.5" fill="#D94A26" opacity="0.92"><animate attributeName="height" from="2" to="74" dur="0.55s" begin="0.33s" fill="freeze" /><animate attributeName="y" from="164" to="92.0" dur="0.55s" begin="0.33s" fill="freeze" /></rect>
+    <rect x="408.8" y="152.0" width="7.4" height="14" rx="1.5" fill="#889962" opacity="0.92"><animate attributeName="height" from="2" to="14" dur="0.55s" begin="0.35s" fill="freeze" /><animate attributeName="y" from="164" to="152.0" dur="0.55s" begin="0.35s" fill="freeze" /></rect>
+    <rect x="420.2" y="125.0" width="7.4" height="41" rx="1.5" fill="#59633A" opacity="0.92"><animate attributeName="height" from="2" to="41" dur="0.55s" begin="0.38s" fill="freeze" /><animate attributeName="y" from="164" to="125.0" dur="0.55s" begin="0.38s" fill="freeze" /></rect>
+    <rect x="431.6" y="158.0" width="7.4" height="8" rx="1.5" fill="#889962" opacity="0.92"><animate attributeName="height" from="2" to="8" dur="0.55s" begin="0.40s" fill="freeze" /><animate attributeName="y" from="164" to="158.0" dur="0.55s" begin="0.40s" fill="freeze" /></rect>
+    <rect x="443.0" y="162.0" width="7.4" height="4" rx="1.5" fill="#E6E0D4" opacity="0.92"><animate attributeName="height" from="2" to="4" dur="0.55s" begin="0.42s" fill="freeze" /><animate attributeName="y" from="164" to="162.0" dur="0.55s" begin="0.42s" fill="freeze" /></rect>
+    <rect x="454.4" y="162.0" width="7.4" height="4" rx="1.5" fill="#E6E0D4" opacity="0.92"><animate attributeName="height" from="2" to="4" dur="0.55s" begin="0.45s" fill="freeze" /><animate attributeName="y" from="164" to="162.0" dur="0.55s" begin="0.45s" fill="freeze" /></rect>
+    <rect x="465.8" y="162.0" width="7.4" height="4" rx="1.5" fill="#E6E0D4" opacity="0.92"><animate attributeName="height" from="2" to="4" dur="0.55s" begin="0.48s" fill="freeze" /><animate attributeName="y" from="164" to="162.0" dur="0.55s" begin="0.48s" fill="freeze" /></rect>
+    <rect x="477.2" y="162.0" width="7.4" height="4" rx="1.5" fill="#E6E0D4" opacity="0.92"><animate attributeName="height" from="2" to="4" dur="0.55s" begin="0.50s" fill="freeze" /><animate attributeName="y" from="164" to="162.0" dur="0.55s" begin="0.50s" fill="freeze" /></rect>
+    <rect x="488.6" y="162.0" width="7.4" height="4" rx="1.5" fill="#E6E0D4" opacity="0.92"><animate attributeName="height" from="2" to="4" dur="0.55s" begin="0.53s" fill="freeze" /><animate attributeName="y" from="164" to="162.0" dur="0.55s" begin="0.53s" fill="freeze" /></rect>
+    <rect x="500.0" y="158.0" width="7.4" height="8" rx="1.5" fill="#889962" opacity="0.92"><animate attributeName="height" from="2" to="8" dur="0.55s" begin="0.55s" fill="freeze" /><animate attributeName="y" from="164" to="158.0" dur="0.55s" begin="0.55s" fill="freeze" /></rect>
+    <rect x="511.4" y="158.0" width="7.4" height="8" rx="1.5" fill="#889962" opacity="0.92"><animate attributeName="height" from="2" to="8" dur="0.55s" begin="0.58s" fill="freeze" /><animate attributeName="y" from="164" to="158.0" dur="0.55s" begin="0.58s" fill="freeze" /></rect>
+    <rect x="522.8" y="162.0" width="7.4" height="4" rx="1.5" fill="#E6E0D4" opacity="0.92"><animate attributeName="height" from="2" to="4" dur="0.55s" begin="0.60s" fill="freeze" /><animate attributeName="y" from="164" to="162.0" dur="0.55s" begin="0.60s" fill="freeze" /></rect>
+    <rect x="534.2" y="162.0" width="7.4" height="4" rx="1.5" fill="#E6E0D4" opacity="0.92"><animate attributeName="height" from="2" to="4" dur="0.55s" begin="0.63s" fill="freeze" /><animate attributeName="y" from="164" to="162.0" dur="0.55s" begin="0.63s" fill="freeze" /></rect>
+    <rect x="545.6" y="158.0" width="7.4" height="8" rx="1.5" fill="#889962" opacity="0.92"><animate attributeName="height" from="2" to="8" dur="0.55s" begin="0.65s" fill="freeze" /><animate attributeName="y" from="164" to="158.0" dur="0.55s" begin="0.65s" fill="freeze" /></rect>
+    <rect x="557.0" y="162.0" width="7.4" height="4" rx="1.5" fill="#E6E0D4" opacity="0.92"><animate attributeName="height" from="2" to="4" dur="0.55s" begin="0.68s" fill="freeze" /><animate attributeName="y" from="164" to="162.0" dur="0.55s" begin="0.68s" fill="freeze" /></rect>
+  </g>
+
+  <text x="272" y="186" font-family="'SF Mono', 'JetBrains Mono', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="9" letter-spacing="1" fill="#858176">JUN</text>
+  <text x="420" y="186" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="9" letter-spacing="1" fill="#858176">SEP</text>
+  <text x="568" y="186" text-anchor="end" font-family="'SF Mono', 'JetBrains Mono', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="9" letter-spacing="1" fill="#858176">DEC</text>
+  <text x="272" y="203" font-family="'Helvetica Neue', 'SF Pro Text', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="9.8" fill="#858176">Weekly pulse — moss for steady pace, vermilion for peaks</text>
+
+  <!-- Right column: language composition by bytes -->
+  <text x="616" y="57" font-family="'SF Mono', 'JetBrains Mono', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="1.4" fill="#858176">CODE COMPOSITION</text>
+  <text x="854" y="57" text-anchor="end" font-family="'SF Mono', 'JetBrains Mono', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="9" fill="#858176">BY BYTES</text>
+
+  <g>
+    <rect x="616" y="68" width="78" height="9" rx="1.5" fill="#D94A26" />
+    <rect x="696" y="68" width="61" height="9" rx="1.5" fill="#59633A" />
+    <rect x="759" y="68" width="47" height="9" rx="1.5" fill="#5D808E" />
+    <rect x="808" y="68" width="37" height="9" rx="1.5" fill="#B87D32" />
+    <rect x="847" y="68" width="5" height="9" rx="1.5" fill="#747169" />
+  </g>
+
+  <g>
+    <rect x="616" y="92" width="7" height="7" rx="1" fill="#D94A26" />
+    <text x="631" y="99" font-family="'SF Mono', 'JetBrains Mono', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" fill="#161614">Rust</text>
+    <text x="854" y="99" text-anchor="end" font-family="'SF Mono', 'JetBrains Mono', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" fill="#54524B">33.4%</text>
+    <rect x="616" y="112" width="7" height="7" rx="1" fill="#59633A" />
+    <text x="631" y="119" font-family="'SF Mono', 'JetBrains Mono', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" fill="#161614">TypeScript</text>
+    <text x="854" y="119" text-anchor="end" font-family="'SF Mono', 'JetBrains Mono', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" fill="#54524B">26.2%</text>
+    <rect x="616" y="132" width="7" height="7" rx="1" fill="#5D808E" />
+    <text x="631" y="139" font-family="'SF Mono', 'JetBrains Mono', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" fill="#161614">JavaScript</text>
+    <text x="854" y="139" text-anchor="end" font-family="'SF Mono', 'JetBrains Mono', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" fill="#54524B">20.4%</text>
+    <rect x="616" y="152" width="7" height="7" rx="1" fill="#B87D32" />
+    <text x="631" y="159" font-family="'SF Mono', 'JetBrains Mono', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" fill="#161614">HTML / CSS</text>
+    <text x="854" y="159" text-anchor="end" font-family="'SF Mono', 'JetBrains Mono', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" fill="#54524B">16.3%</text>
+    <rect x="616" y="172" width="7" height="7" rx="1" fill="#747169" />
+    <text x="631" y="179" font-family="'SF Mono', 'JetBrains Mono', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" fill="#161614">Python</text>
+    <text x="854" y="179" text-anchor="end" font-family="'SF Mono', 'JetBrains Mono', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" fill="#54524B">3.2%</text>
+  </g>
+</svg>
