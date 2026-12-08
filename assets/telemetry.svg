@@ -6,7 +6,7 @@
 
   <!-- Left column -->
   <text x="26" y="34" font-family="'SF Mono', 'JetBrains Mono', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="10" fill="#848076">Contributions (12m)</text>
-  <text x="26" y="88" font-family="Georgia, 'Times New Roman', serif" font-size="48" font-weight="700" fill="#161614">402</text>
+  <text x="26" y="88" font-family="Georgia, 'Times New Roman', serif" font-size="48" font-weight="700" fill="#161614">404</text>
 
   <line x1="26" y1="108" x2="218" y2="108" stroke="#EAE4D8" stroke-width="1" />
 
@@ -16,7 +16,7 @@
   <text x="98" y="136" font-family="'Helvetica Neue', 'SF Pro Display', 'Segoe UI', Arial, sans-serif" font-size="19" font-weight="700" fill="#161614">7</text>
   <text x="98" y="153" font-family="'SF Mono', 'JetBrains Mono', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="9.5" fill="#848076">repos</text>
 
-  <text x="164" y="136" font-family="'Helvetica Neue', 'SF Pro Display', 'Segoe UI', Arial, sans-serif" font-size="19" font-weight="700" fill="#59633A">63</text>
+  <text x="164" y="136" font-family="'Helvetica Neue', 'SF Pro Display', 'Segoe UI', Arial, sans-serif" font-size="19" font-weight="700" fill="#59633A">64</text>
   <text x="164" y="153" font-family="'SF Mono', 'JetBrains Mono', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="9.5" fill="#848076">active days</text>
 
   <!-- Middle column -->
@@ -28,32 +28,32 @@
   <line x1="268" y1="136.5" x2="564" y2="136.5" stroke="#E2DCD0" stroke-width="1" />
 
   <g>
-    <rect x="268.0" y="132.0" width="7.4" height="4" rx="1.5" fill="#EAE4D8" opacity="0.92"><animate attributeName="height" from="2" to="4" dur="0.5s" begin="0.04s" fill="freeze" /><animate attributeName="y" from="134" to="132.0" dur="0.5s" begin="0.04s" fill="freeze" /></rect>
+    <rect x="268.0" y="128.0" width="7.4" height="8" rx="1.5" fill="#8B9B65" opacity="0.92"><animate attributeName="height" from="2" to="8" dur="0.5s" begin="0.04s" fill="freeze" /><animate attributeName="y" from="134" to="128.0" dur="0.5s" begin="0.04s" fill="freeze" /></rect>
     <rect x="279.4" y="128.0" width="7.4" height="8" rx="1.5" fill="#8B9B65" opacity="0.92"><animate attributeName="height" from="2" to="8" dur="0.5s" begin="0.06s" fill="freeze" /><animate attributeName="y" from="134" to="128.0" dur="0.5s" begin="0.06s" fill="freeze" /></rect>
     <rect x="290.8" y="128.0" width="7.4" height="8" rx="1.5" fill="#8B9B65" opacity="0.92"><animate attributeName="height" from="2" to="8" dur="0.5s" begin="0.08s" fill="freeze" /><animate attributeName="y" from="134" to="128.0" dur="0.5s" begin="0.08s" fill="freeze" /></rect>
-    <rect x="302.2" y="128.0" width="7.4" height="8" rx="1.5" fill="#8B9B65" opacity="0.92"><animate attributeName="height" from="2" to="8" dur="0.5s" begin="0.11s" fill="freeze" /><animate attributeName="y" from="134" to="128.0" dur="0.5s" begin="0.11s" fill="freeze" /></rect>
-    <rect x="313.6" y="123.0" width="7.4" height="13" rx="1.5" fill="#8B9B65" opacity="0.92"><animate attributeName="height" from="2" to="13" dur="0.5s" begin="0.13s" fill="freeze" /><animate attributeName="y" from="134" to="123.0" dur="0.5s" begin="0.13s" fill="freeze" /></rect>
-    <rect x="325.0" y="126.0" width="7.4" height="10" rx="1.5" fill="#8B9B65" opacity="0.92"><animate attributeName="height" from="2" to="10" dur="0.5s" begin="0.15s" fill="freeze" /><animate attributeName="y" from="134" to="126.0" dur="0.5s" begin="0.15s" fill="freeze" /></rect>
-    <rect x="336.4" y="107.0" width="7.4" height="29" rx="1.5" fill="#8B9B65" opacity="0.92"><animate attributeName="height" from="2" to="29" dur="0.5s" begin="0.17s" fill="freeze" /><animate attributeName="y" from="134" to="107.0" dur="0.5s" begin="0.17s" fill="freeze" /></rect>
+    <rect x="302.2" y="125.0" width="7.4" height="11" rx="1.5" fill="#8B9B65" opacity="0.92"><animate attributeName="height" from="2" to="11" dur="0.5s" begin="0.11s" fill="freeze" /><animate attributeName="y" from="134" to="125.0" dur="0.5s" begin="0.11s" fill="freeze" /></rect>
+    <rect x="313.6" y="128.0" width="7.4" height="8" rx="1.5" fill="#8B9B65" opacity="0.92"><animate attributeName="height" from="2" to="8" dur="0.5s" begin="0.13s" fill="freeze" /><animate attributeName="y" from="134" to="128.0" dur="0.5s" begin="0.13s" fill="freeze" /></rect>
+    <rect x="325.0" y="102.0" width="7.4" height="34" rx="1.5" fill="#59633A" opacity="0.92"><animate attributeName="height" from="2" to="34" dur="0.5s" begin="0.15s" fill="freeze" /><animate attributeName="y" from="134" to="102.0" dur="0.5s" begin="0.15s" fill="freeze" /></rect>
+    <rect x="336.4" y="116.0" width="7.4" height="20" rx="1.5" fill="#8B9B65" opacity="0.92"><animate attributeName="height" from="2" to="20" dur="0.5s" begin="0.17s" fill="freeze" /><animate attributeName="y" from="134" to="116.0" dur="0.5s" begin="0.17s" fill="freeze" /></rect>
     <rect x="347.8" y="128.0" width="7.4" height="8" rx="1.5" fill="#8B9B65" opacity="0.92"><animate attributeName="height" from="2" to="8" dur="0.5s" begin="0.19s" fill="freeze" /><animate attributeName="y" from="134" to="128.0" dur="0.5s" begin="0.19s" fill="freeze" /></rect>
     <rect x="359.2" y="132.0" width="7.4" height="4" rx="1.5" fill="#EAE4D8" opacity="0.92"><animate attributeName="height" from="2" to="4" dur="0.5s" begin="0.22s" fill="freeze" /><animate attributeName="y" from="134" to="132.0" dur="0.5s" begin="0.22s" fill="freeze" /></rect>
     <rect x="370.6" y="132.0" width="7.4" height="4" rx="1.5" fill="#EAE4D8" opacity="0.92"><animate attributeName="height" from="2" to="4" dur="0.5s" begin="0.24s" fill="freeze" /><animate attributeName="y" from="134" to="132.0" dur="0.5s" begin="0.24s" fill="freeze" /></rect>
-    <rect x="382.0" y="132.0" width="7.4" height="4" rx="1.5" fill="#EAE4D8" opacity="0.92"><animate attributeName="height" from="2" to="4" dur="0.5s" begin="0.26s" fill="freeze" /><animate attributeName="y" from="134" to="132.0" dur="0.5s" begin="0.26s" fill="freeze" /></rect>
-    <rect x="393.4" y="66.0" width="7.4" height="70" rx="1.5" fill="#D94A26" opacity="0.92"><animate attributeName="height" from="2" to="70" dur="0.5s" begin="0.28s" fill="freeze" /><animate attributeName="y" from="134" to="66.0" dur="0.5s" begin="0.28s" fill="freeze" /></rect>
-    <rect x="404.8" y="123.0" width="7.4" height="13" rx="1.5" fill="#8B9B65" opacity="0.92"><animate attributeName="height" from="2" to="13" dur="0.5s" begin="0.30s" fill="freeze" /><animate attributeName="y" from="134" to="123.0" dur="0.5s" begin="0.30s" fill="freeze" /></rect>
-    <rect x="416.2" y="97.0" width="7.4" height="39" rx="1.5" fill="#59633A" opacity="0.92"><animate attributeName="height" from="2" to="39" dur="0.5s" begin="0.33s" fill="freeze" /><animate attributeName="y" from="134" to="97.0" dur="0.5s" begin="0.33s" fill="freeze" /></rect>
-    <rect x="427.6" y="128.0" width="7.4" height="8" rx="1.5" fill="#8B9B65" opacity="0.92"><animate attributeName="height" from="2" to="8" dur="0.5s" begin="0.35s" fill="freeze" /><animate attributeName="y" from="134" to="128.0" dur="0.5s" begin="0.35s" fill="freeze" /></rect>
+    <rect x="382.0" y="66.0" width="7.4" height="70" rx="1.5" fill="#D94A26" opacity="0.92"><animate attributeName="height" from="2" to="70" dur="0.5s" begin="0.26s" fill="freeze" /><animate attributeName="y" from="134" to="66.0" dur="0.5s" begin="0.26s" fill="freeze" /></rect>
+    <rect x="393.4" y="127.0" width="7.4" height="9" rx="1.5" fill="#8B9B65" opacity="0.92"><animate attributeName="height" from="2" to="9" dur="0.5s" begin="0.28s" fill="freeze" /><animate attributeName="y" from="134" to="127.0" dur="0.5s" begin="0.28s" fill="freeze" /></rect>
+    <rect x="404.8" y="115.0" width="7.4" height="21" rx="1.5" fill="#8B9B65" opacity="0.92"><animate attributeName="height" from="2" to="21" dur="0.5s" begin="0.30s" fill="freeze" /><animate attributeName="y" from="134" to="115.0" dur="0.5s" begin="0.30s" fill="freeze" /></rect>
+    <rect x="416.2" y="104.0" width="7.4" height="32" rx="1.5" fill="#59633A" opacity="0.92"><animate attributeName="height" from="2" to="32" dur="0.5s" begin="0.33s" fill="freeze" /><animate attributeName="y" from="134" to="104.0" dur="0.5s" begin="0.33s" fill="freeze" /></rect>
+    <rect x="427.6" y="132.0" width="7.4" height="4" rx="1.5" fill="#EAE4D8" opacity="0.92"><animate attributeName="height" from="2" to="4" dur="0.5s" begin="0.35s" fill="freeze" /><animate attributeName="y" from="134" to="132.0" dur="0.5s" begin="0.35s" fill="freeze" /></rect>
     <rect x="439.0" y="132.0" width="7.4" height="4" rx="1.5" fill="#EAE4D8" opacity="0.92"><animate attributeName="height" from="2" to="4" dur="0.5s" begin="0.37s" fill="freeze" /><animate attributeName="y" from="134" to="132.0" dur="0.5s" begin="0.37s" fill="freeze" /></rect>
     <rect x="450.4" y="132.0" width="7.4" height="4" rx="1.5" fill="#EAE4D8" opacity="0.92"><animate attributeName="height" from="2" to="4" dur="0.5s" begin="0.39s" fill="freeze" /><animate attributeName="y" from="134" to="132.0" dur="0.5s" begin="0.39s" fill="freeze" /></rect>
     <rect x="461.8" y="132.0" width="7.4" height="4" rx="1.5" fill="#EAE4D8" opacity="0.92"><animate attributeName="height" from="2" to="4" dur="0.5s" begin="0.41s" fill="freeze" /><animate attributeName="y" from="134" to="132.0" dur="0.5s" begin="0.41s" fill="freeze" /></rect>
     <rect x="473.2" y="132.0" width="7.4" height="4" rx="1.5" fill="#EAE4D8" opacity="0.92"><animate attributeName="height" from="2" to="4" dur="0.5s" begin="0.44s" fill="freeze" /><animate attributeName="y" from="134" to="132.0" dur="0.5s" begin="0.44s" fill="freeze" /></rect>
-    <rect x="484.6" y="132.0" width="7.4" height="4" rx="1.5" fill="#EAE4D8" opacity="0.92"><animate attributeName="height" from="2" to="4" dur="0.5s" begin="0.46s" fill="freeze" /><animate attributeName="y" from="134" to="132.0" dur="0.5s" begin="0.46s" fill="freeze" /></rect>
+    <rect x="484.6" y="128.0" width="7.4" height="8" rx="1.5" fill="#8B9B65" opacity="0.92"><animate attributeName="height" from="2" to="8" dur="0.5s" begin="0.46s" fill="freeze" /><animate attributeName="y" from="134" to="128.0" dur="0.5s" begin="0.46s" fill="freeze" /></rect>
     <rect x="496.0" y="128.0" width="7.4" height="8" rx="1.5" fill="#8B9B65" opacity="0.92"><animate attributeName="height" from="2" to="8" dur="0.5s" begin="0.48s" fill="freeze" /><animate attributeName="y" from="134" to="128.0" dur="0.5s" begin="0.48s" fill="freeze" /></rect>
-    <rect x="507.4" y="128.0" width="7.4" height="8" rx="1.5" fill="#8B9B65" opacity="0.92"><animate attributeName="height" from="2" to="8" dur="0.5s" begin="0.50s" fill="freeze" /><animate attributeName="y" from="134" to="128.0" dur="0.5s" begin="0.50s" fill="freeze" /></rect>
+    <rect x="507.4" y="132.0" width="7.4" height="4" rx="1.5" fill="#EAE4D8" opacity="0.92"><animate attributeName="height" from="2" to="4" dur="0.5s" begin="0.50s" fill="freeze" /><animate attributeName="y" from="134" to="132.0" dur="0.5s" begin="0.50s" fill="freeze" /></rect>
     <rect x="518.8" y="132.0" width="7.4" height="4" rx="1.5" fill="#EAE4D8" opacity="0.92"><animate attributeName="height" from="2" to="4" dur="0.5s" begin="0.52s" fill="freeze" /><animate attributeName="y" from="134" to="132.0" dur="0.5s" begin="0.52s" fill="freeze" /></rect>
-    <rect x="530.2" y="132.0" width="7.4" height="4" rx="1.5" fill="#EAE4D8" opacity="0.92"><animate attributeName="height" from="2" to="4" dur="0.5s" begin="0.55s" fill="freeze" /><animate attributeName="y" from="134" to="132.0" dur="0.5s" begin="0.55s" fill="freeze" /></rect>
+    <rect x="530.2" y="128.0" width="7.4" height="8" rx="1.5" fill="#8B9B65" opacity="0.92"><animate attributeName="height" from="2" to="8" dur="0.5s" begin="0.55s" fill="freeze" /><animate attributeName="y" from="134" to="128.0" dur="0.5s" begin="0.55s" fill="freeze" /></rect>
     <rect x="541.6" y="128.0" width="7.4" height="8" rx="1.5" fill="#8B9B65" opacity="0.92"><animate attributeName="height" from="2" to="8" dur="0.5s" begin="0.57s" fill="freeze" /><animate attributeName="y" from="134" to="128.0" dur="0.5s" begin="0.57s" fill="freeze" /></rect>
-    <rect x="553.0" y="132.0" width="7.4" height="4" rx="1.5" fill="#EAE4D8" opacity="0.92"><animate attributeName="height" from="2" to="4" dur="0.5s" begin="0.59s" fill="freeze" /><animate attributeName="y" from="134" to="132.0" dur="0.5s" begin="0.59s" fill="freeze" /></rect>
+    <rect x="553.0" y="128.0" width="7.4" height="8" rx="1.5" fill="#8B9B65" opacity="0.92"><animate attributeName="height" from="2" to="8" dur="0.5s" begin="0.59s" fill="freeze" /><animate attributeName="y" from="134" to="128.0" dur="0.5s" begin="0.59s" fill="freeze" /></rect>
   </g>
 
   <text x="268" y="155" font-family="'SF Mono', 'JetBrains Mono', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="9.5" fill="#848076">Jun</text>
@@ -65,26 +65,26 @@
   <text x="854" y="34" text-anchor="end" font-family="'SF Mono', 'JetBrains Mono', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="9.5" fill="#848076">2026-12-08</text>
 
   <g>
-    <rect x="616" y="46" width="78" height="8" rx="1.5" fill="#D94A26" />
-    <rect x="696" y="46" width="61" height="8" rx="1.5" fill="#59633A" />
-    <rect x="759" y="46" width="47" height="8" rx="1.5" fill="#5D808E" />
-    <rect x="808" y="46" width="37" height="8" rx="1.5" fill="#B87D32" />
-    <rect x="847" y="46" width="5" height="8" rx="1.5" fill="#747169" />
+    <rect x="616" y="46" width="77" height="8" rx="1.5" fill="#D94A26" />
+    <rect x="695" y="46" width="60" height="8" rx="1.5" fill="#59633A" />
+    <rect x="757" y="46" width="48" height="8" rx="1.5" fill="#5D808E" />
+    <rect x="807" y="46" width="37" height="8" rx="1.5" fill="#B87D32" />
+    <rect x="846" y="46" width="6" height="8" rx="1.5" fill="#747169" />
   </g>
 
   <g>
     <rect x="616" y="70" width="7" height="7" rx="1" fill="#D94A26" />
     <text x="631" y="77" font-family="'SF Mono', 'JetBrains Mono', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" fill="#161614">Rust</text>
-    <text x="854" y="77" text-anchor="end" font-family="'SF Mono', 'JetBrains Mono', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" fill="#52504A">33.4%</text>
+    <text x="854" y="77" text-anchor="end" font-family="'SF Mono', 'JetBrains Mono', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" fill="#52504A">33.2%</text>
     <rect x="616" y="89" width="7" height="7" rx="1" fill="#59633A" />
     <text x="631" y="96" font-family="'SF Mono', 'JetBrains Mono', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" fill="#161614">TypeScript</text>
-    <text x="854" y="96" text-anchor="end" font-family="'SF Mono', 'JetBrains Mono', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" fill="#52504A">26.2%</text>
+    <text x="854" y="96" text-anchor="end" font-family="'SF Mono', 'JetBrains Mono', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" fill="#52504A">26.1%</text>
     <rect x="616" y="108" width="7" height="7" rx="1" fill="#5D808E" />
     <text x="631" y="115" font-family="'SF Mono', 'JetBrains Mono', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" fill="#161614">JavaScript</text>
-    <text x="854" y="115" text-anchor="end" font-family="'SF Mono', 'JetBrains Mono', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" fill="#52504A">20.4%</text>
+    <text x="854" y="115" text-anchor="end" font-family="'SF Mono', 'JetBrains Mono', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" fill="#52504A">20.8%</text>
     <rect x="616" y="127" width="7" height="7" rx="1" fill="#B87D32" />
     <text x="631" y="134" font-family="'SF Mono', 'JetBrains Mono', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" fill="#161614">HTML / CSS</text>
-    <text x="854" y="134" text-anchor="end" font-family="'SF Mono', 'JetBrains Mono', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" fill="#52504A">16.3%</text>
+    <text x="854" y="134" text-anchor="end" font-family="'SF Mono', 'JetBrains Mono', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" fill="#52504A">16.2%</text>
     <rect x="616" y="146" width="7" height="7" rx="1" fill="#747169" />
     <text x="631" y="153" font-family="'SF Mono', 'JetBrains Mono', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" fill="#161614">Python</text>
     <text x="854" y="153" text-anchor="end" font-family="'SF Mono', 'JetBrains Mono', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" fill="#52504A">3.2%</text>
