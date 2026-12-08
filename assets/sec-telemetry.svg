@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="40" viewBox="0 0 880 40" role="img" aria-label="02 FIELD TELEMETRY">
-  <rect x="0.5" y="0.5" width="879" height="39" rx="5" fill="#F4F0E7" stroke="#DED8CC" />
-  <rect x="0.5" y="0.5" width="4" height="39" rx="2" fill="#D94A26" />
-  <text x="20" y="24.5" font-family="'SF Mono', 'JetBrains Mono', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" letter-spacing="1.2" fill="#D94A26">02</text>
-  <text x="44" y="24.5" font-family="'SF Mono', 'JetBrains Mono', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" fill="#858176">/</text>
-  <text x="60" y="24.5" font-family="'SF Mono', 'JetBrains Mono', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" letter-spacing="2" fill="#161614">FIELD TELEMETRY</text>
-  <line x1="229" y1="20" x2="639" y2="20" stroke="#CBC3B4" stroke-width="1" stroke-dasharray="2 3" />
-  <text x="858" y="24" text-anchor="end" font-family="'SF Mono', 'JetBrains Mono', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="0.4" fill="#54524B">Live GitHub log · synced daily</text>
-</svg>

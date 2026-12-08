@@ -1,5 +1,5 @@
 {
-  "syncedDate": "2026.12.08",
+  "syncedDate": "2026-12-08",
   "publicRepos": 7,
   "followers": 14,
   "totalStars": 38,
@@ -34,14 +34,17 @@
     }
   ],
   "repoStars": {
+    "treehey": 1,
     "SlothSpace": 0,
+    "treehey.github.io": 0,
     "NJU-Login-Pro": 32,
     "slothtrip": 0,
     "computer-organization-review": 4,
-    "Enzyme": 1,
-    "treehey": 1
+    "Enzyme": 1
   },
-  "externalStars": {},
+  "externalStars": {
+    "FimelStudio/bingo-but-dont-do-it": 0
+  },
   "weeklySeries": [
     {
       "start": "2026-06-10",

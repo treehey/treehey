@@ -1,30 +1,20 @@
-<!--
-  TREE_HEY // FIELD NOTEBOOK — VOL. 04
-  Editorial warm-paper GitHub profile, auto-synced daily via GitHub Actions.
--->
-
 <div align="center">
   <a href="https://treehey.github.io/" target="_blank" rel="noreferrer">
-    <img src="./assets/hero.svg" width="100%" alt="TREE_HEY — Field Notebook" />
+    <img src="./assets/hero.svg" width="100%" alt="Tree_Hey" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://treehey.github.io/"><strong>Portfolio</strong> · treehey.github.io ↗</a>
+  <a href="https://treehey.github.io/">treehey.github.io</a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="mailto:123kevinlio@gmail.com"><strong>Email</strong> · 123kevinlio@gmail.com</a>
+  <a href="mailto:123kevinlio@gmail.com">123kevinlio@gmail.com</a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://www.instagram.com/tree_hey/"><strong>Instagram</strong> · @tree_hey ↗</a>
+  <a href="https://www.instagram.com/tree_hey/">Instagram</a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://github.com/treehey?tab=repositories"><strong>Archive</strong> · All Repos ↗</a>
+  <a href="https://github.com/treehey?tab=repositories">Repositories</a>
 </p>
 
-<br />
-
-<!-- 01 / SELECTED WORKS -->
-<div align="center">
-  <img src="./assets/sec-works.svg" width="100%" alt="01 / Selected Works" />
-</div>
+### Projects
 
 <div align="center">
   <a href="https://github.com/treehey/SlothSpace"><img src="./assets/work-01-slothspace.svg" width="49%" alt="SlothSpace" /></a>
@@ -33,74 +23,39 @@
   <a href="https://njumatch.com"><img src="./assets/work-03-nju-match.svg" width="49%" alt="NJU Match" /></a>
   <a href="https://github.com/treehey/slothtrip"><img src="./assets/work-04-slothtrip.svg" width="49%" alt="SlothTrip" /></a>
   <br />
-  <a href="https://studiofimel.com/"><img src="./assets/work-05-fimel.svg" width="49%" alt="Fimel Studio" /></a>
+  <a href="https://studiofimel.com/"><img src="./assets/work-05-fimel.svg" width="49%" alt="Fimel" /></a>
   <a href="https://github.com/FimelStudio/bingo-but-dont-do-it"><img src="./assets/work-06-bingo-dont.svg" width="49%" alt="Bingo But Don't Do It" /></a>
 </div>
 
-<br />
-
-<!-- 02 / FIELD TELEMETRY -->
-<div align="center">
-  <img src="./assets/sec-telemetry.svg" width="100%" alt="02 / Field Telemetry" />
-</div>
+### Activity
 
 <div align="center">
-  <img src="./assets/telemetry.svg" width="100%" alt="GitHub Field Telemetry — Auto-synced daily" />
+  <img src="./assets/telemetry.svg" width="100%" alt="GitHub activity summary" />
 </div>
 
 <br />
 
-<!-- 03 / CONTRIBUTION TRACE -->
 <div align="center">
-  <img src="./assets/sec-trace.svg" width="100%" alt="03 / Contribution Trace" />
+  <img src="https://raw.githubusercontent.com/treehey/treehey/output/github-snake.svg" width="100%" alt="Contribution snake" />
 </div>
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/treehey/treehey/output/github-snake.svg" width="100%" alt="Vermilion trace across mossy contributions" />
-  <br />
-  <sub><em>A vermilion trace wandering quietly across mossy commits · refreshed every 12 hours</em></sub>
-</div>
-
-<br />
-
-<!-- 04 / FIELD NOTES (Easter Egg Foldout) -->
 <details>
-<summary><strong><code>04 / FIELD NOTES</code></strong> &nbsp;·&nbsp; Loose pages tucked inside the notebook <em>(click to unfold)</em></summary>
+<summary>Off-screen</summary>
 
 <br />
 
-> *"I care less about flashy demos, and more about shipping ideas into usable, running software — with small details tucked away for those who look closely."*
+It started with Minecraft datapacks, which gave me my first real feel for how systems work. From there it grew into small web experiments, then campus tools and local-first apps used by real people.
 
-- **Craft Log**: Started learning how systems behave through **Minecraft datapacks & voxel logic**, moved on to treating the browser as an interactive sketchbook, and now focus on **real-world campus & local-first products** (`NJU Match`, `NJU Login Pro`, `SlothSpace`, `SlothTrip`) alongside **AI agents and quiet developer tools**.
-- **Sloth Mode**: Slow enough to see the real structure of a problem; deliberate and restrained when shipping the solution.
-- **Off-Screen**: Occasionally behind a viewfinder chasing street light and geometry, looping J-pop, and still experimenting with unusual mechanics inside voxel worlds.
-- **A Quiet Note**: Since you opened this foldout — view the **Raw** source of this README and scroll to the very bottom for an unprinted ex libris stamp.
+Outside of code, I take street photos, loop J-pop, and still hang around voxel worlds with friends. I like hiding small details that most people scroll past.
 
 </details>
 
-<br />
-
-<!-- COLOPHON FOOTER -->
-<div align="center">
-  <a href="https://treehey.github.io/" target="_blank" rel="noreferrer">
-    <img src="./assets/footer.svg" width="100%" alt="TREE_HEY Colophon" />
-  </a>
-</div>
-
 <!--
-  ╔════════════════════════════════════════════════════════════════════╗
-  ║  EX LIBRIS · TREE_HEY // FIELD NOTEBOOK VOL. 04                    ║
-  ╟────────────────────────────────────────────────────────────────────╢
-  ║                                                                    ║
-  ║              .---.         "Sloth pace, sharp craft."              ║
-  ║            .'  _  '.                                               ║
-  ║           /  (o o)  \      You actually opened the raw source.     ║
-  ║          |    \_/    |     Most people scroll past;                ║
-  ║        ======================  a few look behind the paper.        ║
-  ║           \  /   \  /                                              ║
-  ║            `       `       Keep building useful things with        ║
-  ║                            a little quiet personality inside.      ║
-  ║                                                                    ║
-  ║                                             — Tree_Hey [SLOTH]     ║
-  ╚════════════════════════════════════════════════════════════════════╝
+        .---.
+      .'  _  '.
+     /  (o o)  \    hey, you checked the raw source.
+    |    \_/    |   nice.
+  =================
+     \  /   \  /    - treehey
+      `       `
 -->

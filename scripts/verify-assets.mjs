@@ -1,14 +1,12 @@
 #!/usr/bin/env node
 /**
- * Automated verification gate for generated profile SVGs and README references.
- * Ensures every asset is well-formed, English-only, free of placeholder tokens,
- * and matches every local asset reference inside README.md.
+ * Verifies generated profile SVGs and README references.
  */
 
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { SECTIONS, WORKS } from '../config/profile.mjs';
+import { WORKS } from '../config/profile.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT_DIR = path.resolve(__dirname, '..');
@@ -21,14 +19,13 @@ const BAD_TOKEN_REGEX = /\b(undefined|NaN)\b/;
 const expectedFiles = [
   'hero.svg',
   'telemetry.svg',
-  'footer.svg',
-  ...SECTIONS.map((s) => s.file),
   ...WORKS.map((w) => `work-${w.id}-${w.slug}.svg`),
 ];
+const expectedSet = new Set(expectedFiles);
 
 const errors = [];
 
-// 1. Validate expected SVGs
+// 1. Validate expected SVGs and ensure no orphaned SVG files remain
 for (const file of expectedFiles) {
   const fullPath = path.join(ASSETS_DIR, file);
   if (!fs.existsSync(fullPath)) {
@@ -51,7 +48,15 @@ for (const file of expectedFiles) {
   }
 }
 
-// 2. Validate README.md references and language consistency
+if (fs.existsSync(ASSETS_DIR)) {
+  for (const actual of fs.readdirSync(ASSETS_DIR)) {
+    if (actual.endsWith('.svg') && !expectedSet.has(actual)) {
+      errors.push(`Unexpected orphan SVG in assets/: ${actual}`);
+    }
+  }
+}
+
+// 2. Validate README.md references and English-only consistency
 if (!fs.existsSync(README_PATH)) {
   errors.push('Missing README.md');
 } else {
