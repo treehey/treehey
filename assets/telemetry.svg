@@ -62,7 +62,7 @@
 
   <!-- Right column -->
   <text x="616" y="34" font-family="'SF Mono', 'JetBrains Mono', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="10" fill="#848076">Languages</text>
-  <text x="854" y="34" text-anchor="end" font-family="'SF Mono', 'JetBrains Mono', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="9.5" fill="#848076">2026-12-10</text>
+  <text x="854" y="34" text-anchor="end" font-family="'SF Mono', 'JetBrains Mono', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="9.5" fill="#848076">2026-12-11</text>
 
   <g>
     <rect x="616" y="46" width="77" height="8" rx="1.5" fill="#D94A26" />
