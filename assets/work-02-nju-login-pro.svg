@@ -3,7 +3,7 @@
 
   <circle cx="24" cy="29" r="3.5" fill="#5D808E" />
   <text x="36" y="34" font-family="'Helvetica Neue', 'SF Pro Display', 'Segoe UI', Arial, sans-serif" font-size="17.5" font-weight="700" letter-spacing="-0.3" fill="#161614">NJU Login Pro</text>
-  <text x="410" y="33" text-anchor="end" font-family="'SF Mono', 'JetBrains Mono', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" fill="#848076">★ 32 <tspan fill="#D94A26">↗</tspan></text>
+  <text x="410" y="33" text-anchor="end" font-family="'SF Mono', 'JetBrains Mono', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" fill="#848076">★ 33 <tspan fill="#D94A26">↗</tspan></text>
 
   <text x="22" y="62" font-family="'Helvetica Neue', 'SF Pro Text', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="12.4" fill="#52504A">Browser extension for NJU auth and course selection.</text>
   <text x="22" y="81" font-family="'Helvetica Neue', 'SF Pro Text', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="12.4" fill="#52504A">Local captcha solver and seat radar, no cloud API.</text>
