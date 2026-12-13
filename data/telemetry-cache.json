@@ -1,11 +1,11 @@
 {
-  "syncedDate": "2026-12-12",
+  "syncedDate": "2026-12-13",
   "publicRepos": 7,
   "followers": 14,
   "totalStars": 39,
-  "yearContributions": 405,
-  "activeDays": 65,
-  "latestRepoName": "SlothSpace",
+  "yearContributions": 409,
+  "activeDays": 67,
+  "latestRepoName": "slothtrip",
   "languages": [
     {
       "name": "Rust",
@@ -34,11 +34,11 @@
     }
   ],
   "repoStars": {
+    "slothtrip": 0,
     "treehey": 1,
     "SlothSpace": 0,
     "treehey.github.io": 0,
     "NJU-Login-Pro": 33,
-    "slothtrip": 0,
     "computer-organization-review": 4,
     "Enzyme": 1
   },
@@ -46,10 +46,6 @@
     "FimelStudio/bingo-but-dont-do-it": 0
   },
   "weeklySeries": [
-    {
-      "start": "2026-06-14",
-      "value": 4
-    },
     {
       "start": "2026-06-21",
       "value": 3
@@ -148,6 +144,10 @@
     },
     {
       "start": "2026-12-06",
+      "value": 4
+    },
+    {
+      "start": "2026-12-13",
       "value": 3
     }
   ]
