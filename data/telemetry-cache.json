@@ -1,31 +1,31 @@
 {
-  "syncedDate": "2026-12-14",
+  "syncedDate": "2026-12-15",
   "publicRepos": 7,
   "followers": 14,
   "totalStars": 39,
-  "yearContributions": 409,
-  "activeDays": 67,
-  "latestRepoName": "slothtrip",
+  "yearContributions": 426,
+  "activeDays": 68,
+  "latestRepoName": "NJU-Login-Pro",
   "languages": [
     {
       "name": "Rust",
       "bytes": 2038616,
-      "pct": 33.2
+      "pct": 33
     },
     {
       "name": "TypeScript",
       "bytes": 1602295,
-      "pct": 26.1
+      "pct": 26
     },
     {
       "name": "JavaScript",
-      "bytes": 1279254,
-      "pct": 20.8
+      "bytes": 1295607,
+      "pct": 21
     },
     {
       "name": "HTML / CSS",
-      "bytes": 995401,
-      "pct": 16.2
+      "bytes": 1005906,
+      "pct": 16.3
     },
     {
       "name": "Python",
@@ -35,10 +35,10 @@
   ],
   "repoStars": {
     "treehey": 1,
+    "NJU-Login-Pro": 33,
     "slothtrip": 0,
     "SlothSpace": 0,
     "treehey.github.io": 0,
-    "NJU-Login-Pro": 33,
     "computer-organization-review": 4,
     "Enzyme": 1
   },
@@ -88,7 +88,7 @@
     },
     {
       "start": "2026-08-30",
-      "value": 11
+      "value": 12
     },
     {
       "start": "2026-09-06",
@@ -148,7 +148,7 @@
     },
     {
       "start": "2026-12-13",
-      "value": 3
+      "value": 19
     }
   ]
 }
