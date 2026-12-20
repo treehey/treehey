@@ -1,5 +1,5 @@
 {
-  "syncedDate": "2026-12-19",
+  "syncedDate": "2026-12-20",
   "publicRepos": 7,
   "followers": 14,
   "totalStars": 39,
@@ -46,10 +46,6 @@
     "FimelStudio/bingo-but-dont-do-it": 0
   },
   "weeklySeries": [
-    {
-      "start": "2026-06-21",
-      "value": 3
-    },
     {
       "start": "2026-06-28",
       "value": 8
@@ -149,6 +145,10 @@
     {
       "start": "2026-12-13",
       "value": 20
+    },
+    {
+      "start": "2026-12-20",
+      "value": 0
     }
   ]
 }
