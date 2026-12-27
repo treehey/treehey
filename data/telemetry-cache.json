@@ -1,9 +1,9 @@
 {
-  "syncedDate": "2026-12-26",
+  "syncedDate": "2026-12-27",
   "publicRepos": 7,
   "followers": 14,
   "totalStars": 39,
-  "yearContributions": 427,
+  "yearContributions": 428,
   "activeDays": 69,
   "latestRepoName": "NJU-Login-Pro",
   "languages": [
@@ -46,10 +46,6 @@
     "FimelStudio/bingo-but-dont-do-it": 0
   },
   "weeklySeries": [
-    {
-      "start": "2026-06-28",
-      "value": 8
-    },
     {
       "start": "2026-07-05",
       "value": 13
@@ -148,6 +144,10 @@
     },
     {
       "start": "2026-12-20",
+      "value": 1
+    },
+    {
+      "start": "2026-12-27",
       "value": 0
     }
   ]
